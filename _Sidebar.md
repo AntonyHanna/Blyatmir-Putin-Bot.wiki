@@ -1,3 +1,5 @@
+Home
+
 Modules
 * Bad Bot
 * Configuration
